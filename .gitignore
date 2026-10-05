@@ -1,0 +1,32 @@
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+
+# Local runtime / operational data
+backups/
+Backups/
+reports/
+Reports/
+runtime/
+data/live/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Sensitive / local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Venue exports and financial/employee data
+exports/
+venue_data/
+employee_data/
+financial_data/
